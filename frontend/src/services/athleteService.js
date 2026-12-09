@@ -1,6 +1,7 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/athletes";
+// const API_URL = "http://localhost:5000/api/athletes";
+const API_URL = "https://student-athlete-directory.onrender.com/api/athletes";
 
 // Get All Athletes
 export const getAllAthletes = async (params = {}) => {
